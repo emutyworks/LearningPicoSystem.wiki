@@ -3,6 +3,11 @@ Learning PicoSystem game development step by step.
 * [Shop](https://shop.pimoroni.com/products/picosystem)  
 PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's RP2040 chip (that's the little fella that's the core of a Raspberry Pi Pico).  
 
+## Tools
+* [Converter to PNG](http://emutyworks.com/picosystem/conv_png.php)  
+Converter to create 12-bit color data from PNG images.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningPicoSystem/tools_converter_to_png.png" width="">
+
 ## Resources
 * [Getting started with PicoSystem and C++](https://learn.pimoroni.com/article/getting-started-with-picosystem-and-c++)
 * [PicoSystem API Cheatsheet](https://learn.pimoroni.com/article/picosystem-api-cheatsheet)
