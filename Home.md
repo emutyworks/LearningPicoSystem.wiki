@@ -13,6 +13,7 @@ The open, retro-inspired, handheld console for creators.
 
 * [Official](https://32blit.com/)
 * [32blit + Pico SDK](https://github.com/32blit/32blit-sdk/blob/master/docs/pico.md)
+* [picosystem-boilerplate](https://github.com/32blit/picosystem-boilerplate)
 
 ## Reference
 * [Program games on the Pimoroni PicoSystem](https://blog.smittytone.net/2021/11/29/program-games-on-the-pimoroni-picosystem/)  
