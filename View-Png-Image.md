@@ -15,7 +15,7 @@ https://github.com/emutyworks/LearningPicoSystem/tree/main/ViewPngImage
 2. Write the data created in "1." to "image_data.cpp".
 3. Get [pimoroni/picosystem](https://github.com/pimoroni/picosystem).
 4. Copy "CMakeLists.txt" "colour.cpp" and "image_data.cpp" to "picosystem/examples/colour".
-5. cmake/make
+5. make
 6. Copy the created "colour.uf2" to PicoSystem.
 
 * Result  
