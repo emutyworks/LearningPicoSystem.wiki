@@ -21,3 +21,7 @@ https://github.com/emutyworks/LearningPicoSystem/tree/main/ViewPngImage
 * Result  
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningPicoSystem/view_png_image.jpg" width="320">  
+
+* Image drawing sample  
+
+<a href="https://twitter.com/emutyworks/status/1473698697318141955"><img src="https://pbs.twimg.com/media/FHOhDRIaMAA-fgy?format=jpg&name=900x900" width="320"></a> 
