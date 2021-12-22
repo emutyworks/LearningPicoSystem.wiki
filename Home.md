@@ -1,6 +1,6 @@
 Learning PicoSystem game development step by step.
 
-* [PicoSystem (Shop)](https://shop.pimoroni.com/products/picosystem)  
+* [PicoSystem](https://shop.pimoroni.com/products/picosystem)  
 PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's RP2040 chip (that's the little fella that's the core of a Raspberry Pi Pico).  
 
 ## Programming
