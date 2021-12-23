@@ -10,13 +10,16 @@ PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's
 * [Converter to PNG](http://emutyworks.com/picosystem/conv_png.php)  
 Converter to create 12-bit color data from PNG images.  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningPicoSystem/tools_converter_to_png.png" width="">
-* [PIO ASM Syntax Highlighting (VSCode)](https://marketplace.visualstudio.com/items?itemName=chris-hock.pioasm)
 
 ## Resources
 * [Getting started with PicoSystem and C++](https://learn.pimoroni.com/article/getting-started-with-picosystem-and-c++)
 * [PicoSystem API Cheatsheet](https://learn.pimoroni.com/article/picosystem-api-cheatsheet)
 * [PicoSystem libraries and examples](https://github.com/pimoroni/picosystem)
 * [ST7789VW Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/082/882/original/ST7789VW_SPEC_V1.0.pdf)
+
+## Assembly Language
+* [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/) | [Sample Code](https://github.com/Apress/RP2040-Assembly-Language-Programming)
+* [PIO ASM Syntax Highlighting (VScode)](https://marketplace.visualstudio.com/items?itemName=chris-hock.pioasm)
 
 ## 32blit (Game engine/Tools)
 The open, retro-inspired, handheld console for creators.
