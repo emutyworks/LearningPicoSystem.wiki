@@ -25,3 +25,13 @@ https://github.com/emutyworks/LearningPicoSystem/tree/main/ViewPngImage
 * Image drawing sample  
 
 <a href="https://twitter.com/emutyworks/status/1473698697318141955"><img src="https://pbs.twimg.com/media/FHOhDRIaMAA-fgy?format=jpg&name=900x900" width="320"></a> 
+
+## Structure of color data
+https://github.com/pimoroni/picosystem/blob/main/libraries/utility.cpp
+```
+[picosystem/libraries/utility.cpp]
+  color_t rgb(uint8_t r, uint8_t g, uint8_t b, uint8_t a) {
+    // color_t will contain pixel data in the format aaaarrrrggggbbbb
+    return (r & 0xf) | ((a & 0xf) << 4) | ((b & 0xf) << 8) | ((g & 0xf) << 12);
+  }
+```
