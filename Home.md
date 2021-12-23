@@ -15,6 +15,7 @@ Converter to create 12-bit color data from PNG images.
 * [Getting started with PicoSystem and C++](https://learn.pimoroni.com/article/getting-started-with-picosystem-and-c++)
 * [PicoSystem API Cheatsheet](https://learn.pimoroni.com/article/picosystem-api-cheatsheet)
 * [PicoSystem libraries and examples](https://github.com/pimoroni/picosystem)
+* [ST7789VW Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/082/882/original/ST7789VW_SPEC_V1.0.pdf)
 
 ## 32blit (Game engine/Tools)
 The open, retro-inspired, handheld console for creators.
